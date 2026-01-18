@@ -1,0 +1,6 @@
+@Ecomm18.Users.Api_HostAddress = http://localhost:5275
+
+GET {{Ecomm18.Users.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
